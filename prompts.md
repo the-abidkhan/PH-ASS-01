@@ -1,0 +1,1 @@
+1.  I am making a webpage on the topic of Tech Conference . There I added the banner , I added the identity of the speakers and the prices of tickets of 3 different catagories ( standard , pro, team) and lastly the footer . But I want to add some more relevent items after the pricing and before the footer . What would be the most relevent and unique items to add?
